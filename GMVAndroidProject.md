@@ -6,3 +6,13 @@
 
 
 ## 機能追加の手順
+
+
+## gitの流れ
+git pull
+git checkout -b ブランチ名
+git merge master
+実装
+git add -A
+git commit -m "コミットメッセージ"
+git push
