@@ -9,10 +9,10 @@
 
 
 ## gitの流れ
-git pull
-git checkout -b ブランチ名
-git merge master
-実装
-git add -A
-git commit -m "コミットメッセージ"
-git push
+git pull  
+git checkout -b ブランチ名  
+git merge master  
+実装  
+git add -A  
+git commit -m "コミットメッセージ"  
+git push  
