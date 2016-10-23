@@ -20,5 +20,9 @@ git push
 ```
 
 ## 画像の貼り方
-Wikiのリポジトリをクローン
-git clone 
+```
+git clone https://github.com/morivden/GMVProject.wiki.git
+imageフォルダとかを作成して直下に貼りたい画像を追加してpush
+images/hogehoge.png もしくは
+https://github.com/ユーザー/リポジトリ/wiki/images/hogehoge.png
+```
