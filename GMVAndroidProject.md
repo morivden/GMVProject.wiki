@@ -23,6 +23,9 @@ git push
 ```
 git clone https://github.com/morivden/GMVProject.wiki.git
 imageフォルダとかを作成して直下に貼りたい画像を追加してpush
-images/hogehoge.png もしくは
-https://github.com/ユーザー/リポジトリ/wiki/images/hogehoge.png
+パスの指定方法
+images/hogehoge.png(プレビューで表示されない) もしくは
+https://github.com/ユーザー/リポジトリ/wiki/images/hogehoge.png(プレビューでも表示される)
 ```
+以下のサイトを参考に  
+[GithubのWikiで画像を使用する](http://qiita.com/hara_p/items/d8018e2d54bfb762a5d4)
