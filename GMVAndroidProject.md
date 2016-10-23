@@ -16,3 +16,6 @@ git merge master
 git add -A  
 git commit -m "コミットメッセージ"  
 git push  
+
+#### 画像テスト
+![picture test](C:\Users\マグネシウム\Pictures\011.png)
