@@ -9,6 +9,7 @@
 
 
 ## gitの流れ
+```
 git pull  
 git checkout -b ブランチ名  
 git merge master  
@@ -16,4 +17,8 @@ git merge master
 git add -A  
 git commit -m "コミットメッセージ"  
 git push  
+```
 
+## 画像の貼り方
+Wikiのリポジトリをクローン
+git clone 
