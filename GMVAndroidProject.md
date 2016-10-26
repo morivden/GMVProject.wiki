@@ -29,3 +29,37 @@ imageフォルダとかを作成して直下に貼りたい画像を追加して
 images/hogehoge.png(プレビューで表示されない) もしくは
 https://github.com/morivden/GMVProject/wiki/images/hogehoge.png(プレビューでも表示される)
 ```
+
+## Activityのライフサイクル
+
+Androidアプリにおいて、電話をかける、メールを送るなどの  
+ユーザが操作できる画面を提供するには**Activity**を使用する。  
+Activityとはユーザインタフェースの提供やイベント処理などの、  
+ユーザとアプリケーション間のやりとりを仲介する構成要素である。  
+Androidでは1画面に対して1つのActivityが対応づけられるため、  
+ユーザが他のActivityを要求した場合、  
+起動していたActivitは画面を新しいActivityに明け渡し、停止状態に入るか終了処理を行う。  
+
+このようにユーザの要求に応じて、Activityが起動から終了まで  
+状態を移行させていく流れをライフサイクルといい、  
+状態移行時にはActivityクラスのメソッドが読み出される（図1）。  
+それぞれのメソッドをオーバーライドし、その状態に移行したときにしたい処理を記述する。  
+例えば、Activity A（以後 A）を起動した時、  
+AはOnCreate()、OnStart()、OnResume()の順に呼び出す。  
+また、Aが実行中であった時、Activity B（以後 B）が起動したとする。  
+このとき、AはOnPause()を呼び出し、Aが画面から完全に消えたらOnStop()を呼び出す。  
+
+![ライフサイクル](https://github.com/morivden/GMVProject/wiki/images/Activity_Lifecycle.jpg "Activity_Lifecycle")  
+図1. Activityのライフサイクル
+
+図1のそれぞれのメソッドが呼びされるタイミングを以下に記す。
+
+- OnCreate()  : Activityの生成時に呼ばれる
+- OnStart()   : Activityの表示が開始されたときに呼ばれる
+- OnRestart() : 停止状態からの表示再開に遷移するときに呼ばれる
+- OnResume()  : ユーザの操作受付を開始したときに呼ばれる
+- OnPause()   : ユーザの操作受付を中断したときに呼ばれる
+- OnStop()    : Activityの表示を中断したときに呼ばれる
+- OnDestroy() : Activityが破棄されたときに呼ばれる
+
+尚、図1では省略されてるメソッドもあるため、必要に応じて確認すること。
