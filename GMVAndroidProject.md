@@ -30,7 +30,7 @@ images/hogehoge.png(プレビューで表示されない) もしくは
 https://github.com/morivden/GMVProject/wiki/images/hogehoge.png(プレビューでも表示される)
 ```
 
-### Activityのライフサイクル
+## Activityのライフサイクル
 
 Androidアプリにおいて、電話をかける、メールを送るなどの
 ユーザが操作できる画面を提供するには**Activity**を使用する。
@@ -63,4 +63,3 @@ AはOnCreate()、OnStart()、OnResume()の順に呼び出す。
 - OnDestroy() : Activityが破棄されたときに呼ばれる
 
 尚、図1では省略されてるメソッドもあるため、必要に応じて確認すること。
-```
