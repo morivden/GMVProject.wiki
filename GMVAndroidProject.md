@@ -49,7 +49,7 @@ AはOnCreate()、OnStart()、OnResume()の順に呼び出す。
 また、Aが実行中であった時、Activity B（以後 B）が起動したとする。  
 このとき、AはOnPause()を呼び出し、Aが画面から完全に消えたらOnStop()を呼び出す。  
 
-<img src="https://github.com/morivden/GMVProject/wiki/images/Activity_Lifecycle.jpg" width="120%">
+<img src="https://github.com/morivden/GMVProject/wiki/images/Activity_Lifecycle.jpg" width="150%">
 図1. Activityのライフサイクル
 
 図1のそれぞれのメソッドが呼びされるタイミングを以下に記す。
