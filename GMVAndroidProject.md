@@ -16,8 +16,9 @@ git merge master
 実装  
 git add -A  
 git commit -m "コミットメッセージ"  
-git push  
+git push origin ブランチ名  
 ```
+コンフリクト等の問題が発生した場合はググったりgitに詳しい人に聞いて解決しよう  
 
 ## 画像の貼り方
 以下のサイトを参考に  
