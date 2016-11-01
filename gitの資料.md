@@ -23,75 +23,75 @@ git-scm.com
 
 # コミット
 
-作業用のディレクトリを作成
-mkdir ディレクトリ名
+## 作業用のディレクトリを作成
+`mkdir ディレクトリ名`  
 
-gitで使えるようにする(必須)
-git init
+## gitで使えるようにする(必須)
+`git init`  
 
-ファイルの編集
-index.html
-line1
+ファイルの編集  
+index.html  
+line1  
 
-ステージングエリアにファイルを上げる
-git add ファイル名
+## ステージングエリアにファイルを上げる
+`git add ファイル名`  
 
-ステージングエリアからリポジトリに上げる
-git commit
+## ステージングエリアからリポジトリに上げる
+`git commit`  
 コメントやメッセージを入れる(変更点、修正点などわかるように)
 
-履歴を表示
-git log
+## 履歴を表示
+`git log`  
 
 # gitのログを見る
 
-コミットにつく一意のID
-コミットした人
-コミットした日時
-コミットメッセージ
+- コミットにつく一意のID
+- コミットした人
+- コミットした日時
+- コミットメッセージ
 
-コンパクトに
-git log --oneline
+## コンパクトに
+`git log --oneline`  
 IDとコミットメッセージのみ表示される
 
-変更された場所を見たい
-git log -p
+## 変更された場所を見たい
+`git log -p`  
 
-どのファイルが何箇所変わったか
-git log --stat
+## どのファイルが何箇所変わったか
+`git log --stat`  
 
 # 現在の状態を把握
 
-ファイルを編集
-index.html
-line1
-line2
+ファイルを編集  
+index.html  
+line1  
+line2  
 
-現在の状態を確認
-git status
+## 現在の状態を確認
+`git status`  
 
-変更内容が間違っていたから元に戻す
-git checkout -- ファイル名
+## 変更内容が間違っていたから元に戻す
+`git checkout -- ファイル名`  
 
 # 差分を確認
 
-ファイルを編集
-index.html
-line1
-line2
+ファイルを編集  
+index.html  
+line1  
+line2  
 
-どこがどう変更されたのか知りたい
-git diff
-今さっき変更してまだステージングエリアに上がっていないものに使う
+## どこがどう変更されたのか知りたい
+`git diff`  
 
-git add ファイル名
-↓
-git status
+## 今さっき変更してまだステージングエリアに上がっていないものに使う
+`git add ファイル名`  
+↓  
+`git status`  
 
-ステージングエリアに上がった場合
-git diff --cached
+## ステージングエリアに上がった場合
+`git diff --cached`  
 
-# gtiでのファイル操作
+# gitでのファイル操作
 git addの便利な使い方
 
 ファイルを編集
