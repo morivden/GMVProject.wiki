@@ -1,26 +1,26 @@
 =============================================================
-git : バージョン管理ステム
-git-scm.com
+git : バージョン管理ステム  
+git-scm.com  
 
-1 : 作業ディレクトリ
-2 : ステージングエリア(インデックス)
-3 : リポジトリ(ローカルリポジトリ、リモートリポジトリ)
+1 : 作業ディレクトリ  
+2 : ステージングエリア(インデックス)  
+3 : リポジトリ(ローカルリポジトリ、リモートリポジトリ)  
 =============================================================
-gitの設定
+# gitの設定
 
-必須設定
-git config --global user.name "名前"
-git config --global user.email "メールアドレス"
+## 必須設定
+`git config --global user.name "名前"`  
+`git config --global user.email "メールアドレス"`  
 
-メッセージを色分け
-git config --global color.ui true
+## メッセージを色分け
+`git config --global color.ui true`  
 
-設定の一覧
-git config -l
+## 設定の一覧
+`git config -l`  
 
-ヘルプの見方
-git config --help
-git help config
+## ヘルプの見方
+`git config --help`  
+`git help config`  
 =============================================================
 コミット
 
