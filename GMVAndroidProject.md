@@ -29,6 +29,7 @@
 left, top, right, bottomの順番に指定
 
 ## gitの流れ
+基本的な部分はgitの資料を参考に  
 ```
 git pull  
 git checkout -b ブランチ名  
