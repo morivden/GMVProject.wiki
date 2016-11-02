@@ -33,6 +33,7 @@ left, top, right, bottomの順番に指定
 ```
 git pull  
 git checkout -b ブランチ名  
+(既存のブランチからpullしたい場合)git branch --set-upstream-to=origin/ブランチ名 ブランチ名
 git merge master  
 実装  
 git add -A  
