@@ -197,7 +197,8 @@ AのブランチにBのブランチの内容が反映される
 ### git configの内容の確認
 `git config -l`  
 
-## 共有リポジトリ ourweb.git
+## 共有リポジトリ
+ourweb.git  
 
 A myweb  
 
