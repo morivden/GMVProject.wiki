@@ -93,49 +93,49 @@ line2
 `git diff --cached`  
 
 ## gitでのファイル操作
-git addの便利な使い方
+git addの便利な使い方  
 
-ファイルを編集
-index.html
-line1
-line2
+ファイルを編集  
+index.html  
+line1  
+line2  
 
-git add ファイル名
+`git add ファイル名`  
 
-現在のディレクトリ内のファイルを一気にステージングエリアに上げる
-git add .
+### 現在のディレクトリ内のファイルを一気にステージングエリアに上げる
+`git add .`  
 
-ステージングエリアに上げたりコミットしたものを削除、移動する
-git rm ファイル名
-git mv ファイル名
+### ステージングエリアに上げたりコミットしたものを削除、移動する
+`git rm ファイル名`  
+`git mv ファイル名`  
 
 ## git管理に含めない
-バージョン管理する必要がないファイル
+バージョン管理する必要がないファイル  
 
-.gitignoreを作成
-例 : *.log
-拡張子が.logのファイルを無視
+`.gitignore`を作成  
+例 : *.log  
+拡張子が.logのファイルを無視  
 
-.gitignoreのある階層のディレクトリとサブディレクトリ適用される
+.gitignoreのある階層のディレクトリとサブディレクトリ適用される  
 
 ## 直前のコミットを変更
 
-ファイルを編集
-index.html
-line1
-line2
+ファイルを編集  
+index.html  
+line1  
+line2  
 
-エディタを立ち上げずにすぐにコミット
-git commit -m "メッセージ"
+### エディタを立ち上げずにすぐにコミット
+`git commit -m "メッセージ"`  
 
-直前のコミットを変更したい
-ファイルを編集
-index.html
-line1
-  line2
+### 直前のコミットを変更したい
+ファイルを編集  
+index.html  
+line1  
+  line2  
 
-git commit --amend
-git logを見ると直前のコミットが変更される
+`git commit --amend`  
+git logを見ると直前のコミットが変更される  
 
 ## 過去のバージョンに戻る
 
