@@ -283,8 +283,8 @@ git push -u origin master
 git init
 git add コミットしたいファイル
 git commit -m "コメント"
-git remote add origin git@github.com:Githubで作ったリポジトリのURL
-例:git@github.com:user/repository
+git remote add origin git@github.com:Githubで作ったリポジトリのURL.git
+例:git@github.com:user/repository.git
 git push -u prigin master
 ```
 
