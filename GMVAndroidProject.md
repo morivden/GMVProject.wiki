@@ -8,7 +8,7 @@
 
 ### pull requestの書式
 `#00 hoge コミットメッセージ等`  
-#00はGithubが自動で割り振った番号  
+`#00`はGithubが自動で割り振った番号  
 issue番号を指定することにより、どのissueに対してのpull requestなのかを明確化  
 
 ## 仕様
